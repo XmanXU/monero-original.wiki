@@ -1,10 +1,7 @@
 Official Social Links
 
-Reddit
-https://www.reddit.com/r/MoneroOriginalXMO/
+Website
+https://monero-original.org/
 
 Twitter
-https://twitter.com/monero_original
-
-Telegram
-https://t.me/monerooriginal
+https://twitter.com/XMO_Official

@@ -1,1 +1,1 @@
-http://monerooriginal.io/
+https://monero-original.org
